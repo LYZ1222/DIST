@@ -1,0 +1,49 @@
+{
+  "seed": 2031,
+  "preprocessing": {
+    "min_cells": 50,
+    "min_counts": 10,
+    "normalize_target_sum": 1000000.0,
+    "log1p": false,
+    "hvg_flavor": "seurat_v3",
+    "n_hvg": 2000,
+    "pca_components": 200,
+    "pca_seed": 42
+  },
+  "dist_tensor": {
+    "spatial_neighbors": 12,
+    "semantic_neighbors": 6,
+    "semantic_metric": "cosine",
+    "spatial_hops": 1,
+    "views": ["X", "AX", "A2X"],
+    "admm_initial_penalty": 0.01,
+    "admm_penalty_growth": 1.1,
+    "admm_max_penalty": 10000000000.0,
+    "admm_max_iterations": 100,
+    "admm_tolerance": 0.00001
+  },
+  "training": {
+    "spatial_neighbors": 30,
+    "input_pca_components": 200,
+    "pretrain_epochs": 200,
+    "dec_epochs": 200,
+    "dec_interval": 20,
+    "learning_rate": 0.01,
+    "weight_decay": 0.01,
+    "feature_reconstruction_weight": 10.0,
+    "graph_reconstruction_weight": 0.1,
+    "self_reconstruction_weight": 1.0,
+    "dec_kl_weight": 1.0,
+    "dec_initial_clusters": 10
+  },
+  "clustering": {
+    "method": "Leiden",
+    "latent_neighbors": 18,
+    "resolution": 0.75
+  },
+  "evaluation": {
+    "ground_truth_column": "fine_annot_type",
+    "ground_truth_clusters": 20,
+    "boundary_neighbors": 6
+  }
+}

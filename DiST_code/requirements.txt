@@ -1,0 +1,10 @@
+anndata==0.10.9
+h5py==3.10.0
+igraph==0.9.9
+leidenalg==0.8.9
+numpy==1.26.4
+pandas==2.3.1
+scanpy==1.10.3
+scikit-learn==1.6.1
+scipy==1.13.1
+torch==2.0.1
